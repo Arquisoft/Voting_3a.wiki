@@ -1,7 +1,7 @@
 Welcome to the Voting_3a wiki!
 
 # Proyecto de unificación. 
-_ Para informacion detallada de cada uno de los módulos por favor acudir a la wiki del modulo. Los enlaces a dichas wikis se encuentran en el sidebar. _
+_Para informacion detallada de cada uno de los módulos por favor acudir a la wiki del modulo. Los enlaces a dichas wikis se encuentran en el sidebar._
 
 ##  Desarrolladores
 
