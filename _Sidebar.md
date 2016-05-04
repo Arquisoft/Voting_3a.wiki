@@ -1,0 +1,1 @@
+* Wiki del VoteCounting_3a: https://github.com/Arquisoft/VoteCounting_3a/wiki
